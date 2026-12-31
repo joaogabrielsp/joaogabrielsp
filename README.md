@@ -1,7 +1,7 @@
 <h1 align="center">
   João Gabriel Spina Pinho
   <br>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=2500&pause=500&color=FF914D&center=true&vCenter=true&width=700&lines=Full-Stack+Developer.;Problem+Solver.;Software+Engineer+in+the+Making." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=2500&pause=500&color=FF914D&center=true&vCenter=true&width=700&lines=Full-Stack+Developer.;Problem+Solver.;Software+Engineer." alt="Typing SVG" />
 </h1>
 
 <div align="center">
